@@ -2,4 +2,4 @@
 echo "Ramesh::how are you"
 echo "suresh::i am fine"
 echo "Ramesh::what are you learning"
-echo :suresh::i am learning shell script:
+echo "suresh::i am learning shell script"
